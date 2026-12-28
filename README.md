@@ -3,6 +3,11 @@ Work Related
 
 I learned how to turn speech into text, extract information from news articles, and generate speech from written sentences. This repository brings together my data science project, speech recognition coursework, and audio notebooks.
 
+
+Each folder has its own README with more details about the methods and notebooks.
+
+---
+
 ## Projects and courses
 
 - [**NLP-Based News Understanding**](./NLP-Based-News-Understanding/)  
@@ -14,4 +19,3 @@ I learned how to turn speech into text, extract information from news articles, 
 - [**Audio Lab**](./Audio-Lab/)  
   I learned how to fine-tune **Whisper** for transcription and **SpeechT5** for speech synthesis. I also worked on music genre classification and built a **Gradio** app for speech-to-speech translation into Spanish.
 
-Each folder has its own README with more details about the methods and notebooks.
